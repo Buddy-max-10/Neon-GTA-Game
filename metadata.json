@@ -1,0 +1,6 @@
+{
+  "name": "Neon Coast",
+  "description": "Interactive 3D 1980s tropical-noir Miami coastal city built procedurally with Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
